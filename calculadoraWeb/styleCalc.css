@@ -1,0 +1,83 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #222;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.calculadora {
+  background-color: #333;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+
+.visor {
+  background-color: #111;
+  color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  text-align: right;
+}
+
+.visor-operacao {
+  font-size: 14px;
+  color: gray;
+  height: 20px;
+}
+
+.visor-resultado {
+  font-size: 32px;
+}
+
+/* Teclado: 4 colunas de tamanhos iguais */
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Todos os botões */
+.btn {
+  height: 50px;
+  font-size: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #555;
+  color: white;
+  cursor: pointer;
+}
+
+/* Muda a cor quando passa o mouse */
+.btn:hover {
+  background-color: #777;
+}
+
+/* Botões de função (C, ⌫, %) */
+.btn-func {
+  background-color: #888;
+}
+
+/* Botões de operação (÷ × − +) */
+.btn-op {
+  background-color: #2a7ab0;
+}
+
+/* Botão de igual */
+.btn-igual {
+  background-color: orange;
+  color: black;
+}

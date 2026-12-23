@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="./styleCalc.css">
+</head>
+<body>
+
+  <main class="calculadora">    
+    <div class="visor">
+      <div class="visor-operacao" id="operacao"></div>
+      <div class="visor-resultado" id="resultado">0</div>
+    </div>
+
+    
+    <div class="teclado">
+      
+      <button class="btn btn-func" id="limpar">C</button>
+      <button class="btn btn-func" id="apagar">⌫</button>
+      <button class="btn btn-func" id="operador_porcent">%</button>
+      <button class="btn btn-op" id="operador_divisor">÷</button>
+
+      
+      <button class="btn" value="7">7</button>
+      <button class="btn" value="8">8</button>
+      <button class="btn" value="9">9</button>
+      <button class="btn btn-op" id="operador_multipli">×</button>
+
+      
+      <button class="btn" value="4">4</button>
+      <button class="btn" value="5">5</button>
+      <button class="btn" value="6">6</button>
+      <button class="btn btn-op" id="operador_subtra">−</button>
+
+      
+      <button class="btn" value="1">1</button>
+      <button class="btn" value="2">2</button>
+      <button class="btn" value="3">3</button>
+      <button class="btn btn-op" id="operador_soma">+</button>
+
+      
+      <button class="btn" id="inverter">±</button>
+      <button class="btn" value="0">0</button>
+      <button class="btn" id="decimal">,</button>
+      <button class="btn btn-igual" id="operador_igual">=</button>
+    </div>
+
+  </main>
+    <script src="./dinamiCalc.js"></script>
+</body>
+</html>
